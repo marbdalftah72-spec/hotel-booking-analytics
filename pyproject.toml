@@ -1,0 +1,16 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="hotel-booking-analytics"
+version = "0.1.0"
+description="Hotel booking analytics platform"
+readme = "README.md"
+requires-python=">=3.10"
+license={text="MIT"}
+authors = [{ name = "Ammar" }]
+dependencies = []
+[project.scripts]
+hotel-analytics="hotel_booking_analytics.cli:main"
+[tool.setuptools.packages.find]
+include=["hotel_booking_analytics*"]
