@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Hotel Booking Analytics logo</title>
+  <desc id="desc">A hotel building with lit windows above a rising revenue chart line.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2027"/><stop offset="0.55" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f6c453"/><stop offset="1" stop-color="#f08c3c"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="592" height="592" rx="96" fill="url(#bg)"/>
+  <rect x="216" y="108" width="208" height="348" rx="18" fill="#eaf4f8"/>
+  <rect x="216" y="108" width="208" height="52" rx="18" fill="url(#gold)"/>
+  <text x="320" y="146" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#12303d">HOTEL</text>
+  <g fill="#2c5364">
+    <rect x="248" y="190" width="40" height="40" rx="6"/><rect x="300" y="190" width="40" height="40" rx="6"/><rect x="352" y="190" width="40" height="40" rx="6"/>
+    <rect x="248" y="252" width="40" height="40" rx="6"/><rect x="352" y="252" width="40" height="40" rx="6"/>
+    <rect x="248" y="314" width="40" height="40" rx="6"/><rect x="300" y="314" width="40" height="40" rx="6"/><rect x="352" y="314" width="40" height="40" rx="6"/>
+  </g>
+  <rect x="300" y="252" width="40" height="40" rx="6" fill="#f6c453"/>
+  <rect x="292" y="380" width="56" height="76" rx="8" fill="#12303d"/>
+  <polyline points="96,548 216,500 320,522 440,442 544,398" fill="none" stroke="url(#gold)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#ffffff" stroke="#f08c3c" stroke-width="8">
+    <circle cx="96" cy="548" r="16"/><circle cx="216" cy="500" r="16"/><circle cx="320" cy="522" r="16"/><circle cx="440" cy="442" r="16"/><circle cx="544" cy="398" r="16"/>
+  </g>
+</svg>

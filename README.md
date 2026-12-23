@@ -36,3 +36,13 @@ No external dependencies. Python 3.10+.
 ![Hotel Booking Analytics repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=hotel-booking-analytics&theme=tokyonight&hide_border=true)
 
 [🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+
+---
+
+## Documentation and logo
+
+![Hotel Booking Analytics logo](assets/logo.svg)
+
+- [Documentation index](docs/README.md) — architecture, API, metrics, and pricing guides
+- [Validation guide](docs/validation-guide.md) — run the demo, generate a report, and execute the test suite
+- [License](LICENSE)
